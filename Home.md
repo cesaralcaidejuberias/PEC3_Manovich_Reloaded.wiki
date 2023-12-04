@@ -1,0 +1,1 @@
+Bienvenido a PEC3_Manovich_Reloaded wiki! En esta PEC3 trataremos el tema de la hibridación, mediante un ensayo de de 2 ejemplos de este concepto, utilizando las gafas de Manovich para abordarlos, en este caso los ejemplos elegidos son TikTok y Audible.
